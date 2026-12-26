@@ -347,8 +347,8 @@ function updateEmptyLibraryHint() {
   $('#emptyLibrary').style.display = isEmpty ? 'block' : 'none';
   if(isEmpty) {
     $('#emptyLibrary').innerHTML = hasPublicLibrary
-      ? 'Your personal game library is currently empty.<br>Use the stars below to pin public library games, use the "Add game" button above or drag VTT files here.'
-      : 'Your personal game library is currently empty.<br>Use the "Add game" button above or drag VTT files here.';
+      ? 'Your personal game library is currently empty (v2).<br>Use the stars below to pin public library games, use the "Add game" button above or drag VTT files here.'
+      : 'Your personal game library is currently empty (v2).<br>Use the "Add game" button above or drag VTT files here.';
   }
   $('#emptyLibraryByFilter').style.display = $('#statesList > div:nth-of-type(2) .visible.roomState') || isEmpty ? 'none' : 'block';
 }
