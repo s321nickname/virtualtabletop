@@ -13,7 +13,7 @@ pipeline {
     stages {
         stage('Construir imagen') {
             steps {
-                sh 'echo "Build lanzado desde el Jenkinsfile en Git" && docker build -t vtt:$TAG .'
+                sh 'echo "Build lanzado desde el jenkinsfile en el Git" && docker build -t vtt:$TAG .'
             }
         }
         stage('Docker') {
